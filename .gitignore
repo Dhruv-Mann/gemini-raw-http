@@ -1,0 +1,11 @@
+# Environment variables (Crucial for security)
+.env
+.env.*
+
+# Python virtual environment folder
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
