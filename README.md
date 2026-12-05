@@ -11,5 +11,5 @@ A minimal, production-ready Python implementation demonstrating how to make raw 
 
 1. Clone the repository and navigate to the folder:
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/Dhruv-Mann/gemini-raw-http>
    cd gemini-raw-rest
